@@ -1,0 +1,2 @@
+- Always run `npm run build` after making code changes to ensure no errors
+- Always use components from the design system 'flowbite-react' when creating a component
