@@ -1,7 +1,7 @@
 {
-    "repoIndexingConfig": {
-        "designSystems": [
-            "flowbite-react"
-        ]
-    }
+  "repoIndexingConfig": {
+    "designSystems": [
+      "flowbite-react"
+    ]
+  }
 }
